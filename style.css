@@ -1,0 +1,122 @@
+:root {
+  --bcg-color: rgb(20, 15, 43);
+  --primary-color: rgba(104, 33, 202, 0.646);
+  --secondary-color: rgb(172, 125, 239);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bcg-color);
+}
+
+.box {
+  background-color: var(--primary-color);
+  padding: 2rem;
+  border-radius: 8px;
+  width: 400px;
+  max-height: 100vh;
+}
+
+.qr-header h1 {
+  text-align: center;
+  font-size: 1.7rem;
+  color: #fff;
+  text-shadow: 3px 2px 5px rgb(19, 18, 18);
+
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+
+.qr-header input {
+  width: 100%;
+  margin-block: 12px;
+}
+
+.qr-header input,
+select {
+  padding: 0.5rem;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  outline: none;
+  border: 2px solid var(--secondary-color);
+}
+
+.qr-header label {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-top: 0.6rem;
+}
+
+.qr-header div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.qr-body {
+  display: grid;
+  place-items: center;
+  padding: 1.2rem;
+}
+
+.qr-body img {
+  max-width: 100%;
+  max-height: 100%;
+  padding: 1.2rem;
+  border-radius: 8px;
+  margin-block: 1rem;
+  border: 2px solid var(--secondary-color);
+}
+
+.qr-footer div {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+.qr-footer a {
+  text-decoration: none;
+  color: azure;
+  padding: 10px 2.5rem;
+  background-color: var(--secondary-color);
+  text-shadow: 1px 1px 5px black;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+@media (max-width: 500px) {
+  .box {
+    width: 80%;
+  }
+  .qr-footer a {
+    font-size: 1rem;
+    padding: 1rem 2rem;
+  }
+}
+
+@media (max-width: 366px) {
+  .qr-header label {
+    margin: 0;
+  }
+  .qr-footer a {
+    font-size: 1rem;
+    padding: 1rem 0.8rem;
+  }
+  .qr-header select {
+    width: 100%;
+  }
+  .qr-header div {
+    display: block;
+  }
+}
